@@ -15,4 +15,4 @@ The Project was split in two so we both tried to do 50/50 of the site but we als
 The next steps, we don't know if this is going to pick up and if we are going to be continuing working on the site but hopefully we will or if not we have learned a lot and that just going to help us in the long run.
 
 Summary, the site was a fun project but also challenging at leased for some of us (for me Styrmir :D) and it was good to work on this group projects because these kinds of project most often teach a whole lot of new things that i for one never knew about and to also to get used to working in a group to finish a project.
-So we worked on the site in classes where we were next to each other and we could help each other on the spot with things relating to the site, the style of the side, the database and the functionality on the site as whole.
+So we worked on the site in classes where we were sat next to each other and we could help each other on the spot with things relating to the site, the style of the side, the database and the functionality on the site.
