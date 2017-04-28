@@ -35,3 +35,7 @@
 ### 27. Apríl (FOR3A):
 	Löguðum routing fyrir Profile.
 	Löguðum myndir á síðunni.
+
+### 28. Apríl (VEF3A):
+	Löguðum routing.
+	Byrjuðum að breyta php kóða yfir í Blade kóða.
