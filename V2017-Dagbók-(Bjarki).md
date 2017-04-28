@@ -39,3 +39,8 @@
 ### 28. Apríl (VEF3A):
 	Löguðum routing.
 	Byrjuðum að breyta php kóða yfir í Blade kóða.
+
+### 28. Apríl (GSF2A):
+	Bætti við töflum fyrir bíla.
+	Setti inn gögn.
+	Bætti við Stored Procedures.
