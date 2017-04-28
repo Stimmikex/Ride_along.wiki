@@ -1,6 +1,6 @@
 # Dagbók Fyrir Lokaverkefni Tölvubrautar V2017 - Bjarki Fannar Snorrason
 
-## Síða: http://138.68.181.216/
+## Síða: http://138.68.181.216/home
 ## GitHub Repo (Síða): https://github.com/Stimmikex/Ride_along
 ## GitHub Repo (Database): https://github.com/bjarkifannar/RideAlongDB
 
