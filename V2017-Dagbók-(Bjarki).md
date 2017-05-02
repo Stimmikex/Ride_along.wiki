@@ -44,3 +44,7 @@
 	Bætti við töflum fyrir bíla.
 	Setti inn gögn.
 	Bætti við Stored Procedures.
+
+### 2. Maí:
+	Bætti við API fyrir upplýsingar um bíla.
+	Breytti routing (Setti upp route groups).
