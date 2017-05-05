@@ -11,7 +11,7 @@
  - Added schedule.blade.php (needs some work).
  - Added routes for the sites above.
 
-28/04/2017
+27/04/2017
  - Changed servers.
  - trying to get socialite to work on the server.
  - Added paths for images, icons and slider.
