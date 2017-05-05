@@ -1,0 +1,1 @@
+This site was made by: Bjarki Fannar Snorrason and Styrmir Óli Þorsteinsson
