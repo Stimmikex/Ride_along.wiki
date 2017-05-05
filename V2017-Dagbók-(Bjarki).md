@@ -48,3 +48,17 @@
 ### 2. Maí:
 	Bætti við API fyrir upplýsingar um bíla.
 	Breytti routing (Setti upp route groups).
+
+### 3. Maí:
+	Byrjuðum á chat með node.js.
+
+### 4. Maí (FOR3G):
+	Breytti routing til að nota controllers.
+
+### 5. Maí (VEF3A):
+	Bættum við trigger í database til að fá mynd.
+	Lagaði routes og view fyrir ride.
+
+### 5. Maí (GSF2A):
+	Bætti við get_location og get_all_locations stored procedures.
+	Bætti við add_ride stored procedure.
